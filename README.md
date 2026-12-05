@@ -1,0 +1,18 @@
+# GwithUS 워치페이스
+
+GwithUS가 Google Play에 내는 Wear OS 워치페이스의 공개 문서 저장소입니다. 코드는 두지 않습니다.
+
+- [개인정보처리방침 / Privacy Policy](PRIVACY_POLICY.md): 모든 GwithUS 워치페이스에 함께 적용됩니다.
+- 문의·버그 신고: [Issues](https://github.com/digeloper/gwithus-watchfaces/issues)
+
+| 워치페이스 | 패키지 이름 |
+|---|---|
+| Starry Tourbillon | `com.gwithus.starrytourbillon` |
+| 윤슬 (Yunseul) | `com.gwithus.yunseul` |
+
+---
+
+Public documents for the Wear OS watch faces GwithUS publishes on Google Play. No code is kept here.
+
+- [Privacy Policy](PRIVACY_POLICY.md), shared by every GwithUS watch face
+- Questions and bug reports: [Issues](https://github.com/digeloper/gwithus-watchfaces/issues)
