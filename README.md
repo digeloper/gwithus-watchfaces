@@ -9,6 +9,7 @@ GwithUS가 Google Play에 내는 Wear OS 워치페이스의 공개 문서 저장
 |---|---|
 | Starry Tourbillon | `com.gwithus.starrytourbillon` |
 | 윤슬 (Yunseul) | `com.gwithus.yunseul` |
+| 길잡이 (Wayfinder) | `com.gwithus.wayfinder` |
 
 ---
 
