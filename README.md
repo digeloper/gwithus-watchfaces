@@ -15,6 +15,7 @@ GwithUS가 Google Play에 내는 Wear OS 워치페이스의 공개 문서 저장
 | 심해 (Abyss) | `com.gwithus.abyss` |
 | 빛창 (Lumen) | `com.gwithus.lumen` |
 | 참빛 (True Light) | `com.gwithus.chambit` |
+| 장미창 (Rose Window) | `com.gwithus.rosewindow` |
 
 ---
 
