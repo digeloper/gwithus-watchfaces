@@ -19,6 +19,7 @@ GwithUS가 Google Play에 내는 Wear OS 워치페이스의 공개 문서 저장
 | 장과 절 (Chapter & Verse) | `com.gwithus.chapterverse` |
 | 양 세기 (Counting Sheep) | `com.gwithus.countingsheep` |
 | 등불 (Lamp Unto My Feet) | `com.gwithus.lampuntomyfeet` |
+| 시와 찬송 (Psalms & Hymns) | `com.gwithus.psalmsandhymns` |
 
 ---
 
