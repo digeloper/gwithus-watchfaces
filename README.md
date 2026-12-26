@@ -23,6 +23,7 @@ GwithUS가 Google Play에 내는 Wear OS 워치페이스의 공개 문서 저장
 | 일곱 날 (Seven Days of Creation) | `com.gwithus.sevendaysofcreation` |
 | 산을 향하여 (Lift Up Mine Eyes) | `com.gwithus.liftupmineeyes` |
 | 시냇가에 심은 나무 (Like a Tree Planted) | `com.gwithus.likeatreeplanted` |
+| 바다 가운데 길 (A Way in the Sea) | `com.gwithus.wayinthesea` |
 
 ---
 
