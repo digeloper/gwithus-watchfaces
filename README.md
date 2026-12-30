@@ -27,6 +27,7 @@ GwithUS가 Google Play에 내는 Wear OS 워치페이스의 공개 문서 저장
 | 때를 따라 아름답게 (Beautiful in His Time) | `com.gwithus.beautifulinhistime` |
 | 감람 새 잎사귀 (An Olive Leaf) | `com.gwithus.anoliveleaf` |
 | 별을 보고 (When They Saw the Star) | `com.gwithus.whentheysawthestar` |
+| 사슴과 시냇물 (The Water Brooks) | `com.gwithus.thewaterbrooks` |
 
 ---
 
