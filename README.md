@@ -29,6 +29,8 @@ GwithUS가 Google Play에 내는 Wear OS 워치페이스의 공개 문서 저장
 | 별을 보고 (When They Saw the Star) | `com.gwithus.whentheysawthestar` |
 | 사슴과 시냇물 (The Water Brooks) | `com.gwithus.thewaterbrooks` |
 | 겨자씨 한 알 (A Mustard Seed) | `com.gwithus.amustardseed` |
+| 다윗의 수금 (David's Harp) | `com.gwithus.davidsharp` |
+| 그물을 내리리이다 (Let Down the Net) | `com.gwithus.letdownthenet` |
 
 ---
 
